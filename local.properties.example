@@ -1,0 +1,11 @@
+## Copy to local.properties (Android Studio writes this for you).
+## Do not commit local.properties — it is machine-specific.
+
+# Windows
+# sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+
+# macOS
+# sdk.dir=/Users/YOU/Library/Android/sdk
+
+# Linux
+# sdk.dir=/home/YOU/Android/Sdk
