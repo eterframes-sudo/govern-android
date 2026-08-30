@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#FF061A3A</color>
+    <color name="navy_mid">#FF0B2A56</color>
+    <color name="teal">#FF12C4B8</color>
+    <color name="teal_deep">#FF0B9A92</color>
+    <color name="ic_launcher_background">#FF061A3A</color>
+</resources>
